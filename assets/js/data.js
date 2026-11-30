@@ -51,133 +51,222 @@ window.ADCA = {
   /* ---- hero slider --------------------------------------------------- */
   slides: [
     { img: 'assets/img/2.png',
-      h: 'A partner in your <span>business strategy</span>',
-      p: 'Information and risk management, tax-minimisation plans, business information systems and strategic financial advice.',
+      h: 'Practical advice for <span>business at every stage</span>',
+      p: 'Audit, tax, assurance and business advisory for organisations across India.'
       cta: 'Who We Are', href: 'about.html#who' }
   ],
 
   /* ---- counters (home) ----------------------------------------------- */
   stats: [
-    { n: 66,  suffix: '',  label: 'Years Of Existence' },
-    { n: 300, suffix: '+', label: 'Professionals & Staff' },
-    { n: 8,   suffix: '',  label: 'Branches Across India' }
+    { n: 66, suffix: '', label: 'Years of Practice' },
+    { n: 9,  suffix: '', label: 'Practice Areas' },
+    { n: 8,  suffix: '', label: 'Offices Across India' }
   ],
 
   /* ---- about (home + about page) ------------------------------------- */
   about: {
     heading: ['ABOUT', 'AGARWAL & DHANDHANIA'],
     paras: [
-      'Agarwal & Dhandhania, was founded in 1960 , can trace its roots back well over half a century.',
-      'The firm initially rendered high quality audit and income tax advisory services to clients with operations localised in Western India. Particularly over the last decade however, Agarwal & Dhandhania has rapidly expanded to become a broad-based provider of Management consultancy,accounting and taxation advice to a diverse set of geographically dispersed organizations.',
-      'Agarwal & Dhandhania has grown steadily both in terms of size and the scope of its services, through strengthening its professional team and a sustained focus on providing sound practical advice&hellip;'
+      'Founded in 1960, Agarwal & Dhandhania is a chartered accountancy and advisory firm serving organisations across India.',
+      'From audit and tax, the practice has grown to cover assurance, banking and financial services, risk and governance, accounting, corporate compliance, transactions, startup advisory and staffing.',
+      'Our teams combine technical knowledge with practical execution to help clients meet obligations, manage risk and make well-informed business decisions.'
     ]
   },
 
   /* ---- services ------------------------------------------------------ */
   /* icon = the firm's own PNG; iconWhite = the hover state sprite       */
   services: [
-    {
-      id: 'audit', name: 'Audit &amp; Risk Assurance',
-      icon: 'service4.png', iconWhite: 'service4-white.png',
-      items: ['Statutory Audit.', 'Internal Audit.', 'Tax Audit.', 'Concurrent Audit.',
-              'Due Diligence Audit.', 'Forensic Audit.', 'Operations Audit.',
-              'Management Audit.', 'Compliance Audit.', 'Inspection/ Investigation.',
-              'Certification.', 'Stores Compliance Audit.', 'Fixed Assets Verification.']
-    },
-    {
-      id: 'corporate', name: 'Corporate Advisory',
-      icon: 'service3.png', iconWhite: 'service3-white.png',
-      items: ['Event Management and Mass HR Planning.', 'Business Advisory.',
-              'Transaction Support.', 'Business Valuation.', 'Corporate Finance.',
-              'IFRS Advisory.', 'Merger and Acquisition.',
-              'Private Equity and IPO Support.', 'Corporate Restructuring.',
-              'Information System and Risk Management.']
-    },
-    {
-      id: 'management', name: 'Management Consultancy',
-      icon: 'service2.png', iconWhite: 'service2-white.png',
-      items: ['Strategic decision making.', 'Brainstorming Sessions.',
-              'Evaluation and Training on potential areas.',
-              'Streamlining Operational and Functional aspects.', 'System designing.',
-              "Formulation of SOP's.",
-              'Performance Review and Comparative Analysis.',
-              'Recommendations on Accounting, Taxation and Compliance Issues.']
-    },
-    {
-      id: 'accounting', name: 'Accounting &amp; Business Support',
-      icon: 'service5.png', iconWhite: 'service5-white.png',
-      items: ['Accounting Services Including Management Accounting.',
-              'Review of Accounting Systems.', 'Accounts /System Manual.',
-              'Back–office operations including Payroll/ HR Processing.',
-              'Transaction Processing – Orders/ Claims Processing.',
-              'Standard Operating Processes.', 'Financial Verification.',
-              'Claims Verification and Processing.', 'Certifications.']
-    },
-    {
-      id: 'taxation', name: 'Direct &amp; Indirect Taxation',
-      icon: 'service1.png', iconWhite: 'service1-white.png',
-      groups: [
-        { title: 'Direct Tax',
-          items: ['Registration under Income tax Act - 1961.', 'Filing of tax returns.',
-                  'Tax audits.', 'Representation before tax authorities.',
-                  'Advisory services for Planning deductions / rebates / exemptions under the tax laws.',
-                  'Personal investment strategy for optimum tax Management.',
-                  'Tax management for both Individuals and Corporate level.',
-                  'Investment planning for business expansions.', 'ROC Compliance .'] },
-        { title: 'Indirect Tax — Goods &amp; Service Tax',
-          items: ['Registrations under GST Act.',
-                  'Ascertainment of applicable tax laws and ensuring its compliance.',
-                  'Filing of periodical returns and remittance of tax dues.',
-                  'Providing clarifications and opinions as and when required.',
-                  'Advice on Compliance.',
-                  'Providing Updates on significant changes in law.',
-                  'Assist in compliance with procedures, availing of tax benefits, etc.',
-                  'Assistance during assessments.',
-                  'Litigation services involving strategy, preparation and filing of appeals and representation before the authorities.',
-                  "Conducting introductory and advanced training to acquaint client's staff."] }
-      ]
-    },
-    {
-      id: 'forensic', name: 'Forensic &amp; Investigation Audit',
-      icon: 'service7.png', iconWhite: 'service7-white.png',
-      intro: 'Fraud Prevention and detection is of a paramount importance to every ' +
-             'organisation. We conduct forensic audits with the objective of gathering ' +
-             'quality evidence that can be presented in court or legal proceedings.',
-      items: ['Fraud Investigation.', 'Development of a Fraud Prevention Plan.',
-              'Fraud Hotline.', 'Forensic Auditing.',
-              'Investigations into theft, fraud and corruption.',
-              'Commercial crime investigations.', 'Procurement irregularities.',
-              'Money laundering investigations.',
-              'Financial mismanagement investigations.',
-              'Non-compliance with legislation relating to both the private and public sectors.',
-              'Risk management review.', 'Disciplinary process support.',
-              'Quality assurance reviews.',
-              'Data Mining, Analysis, Observations and Recommendations.']
-    },
-    {
-      id: 'turnkey', name: 'Online &amp; Offline Trunkey Support',
-      icon: 'service8.png', iconWhite: 'service8-white.png',
-      items: ['Reduction in the Total Cost of Ownership.',
-              'Fixed IT Management & Support Costs.',
-              'Increased Efficiency and Competitiveness.',
-              'Increased customer confidence through reduced downtime.',
-              'Scalable and Flexible Payment Plans.',
-              'Quick Implementation of New Technology.',
-              'Professional, Certified, Qualified, Experience IT Professionals.',
-              'Proactive Monitoring and Servicing.',
-              'Continuing Infrastructure Assessment and Auditing.']
-    },
-    {
-      id: 'kpo', name: 'Kpo &amp; Bpo',
-      icon: 'service6.png', iconWhite: 'service6-white.png',
-      paras: ['Business process outsourcing (BPO) is the contracting of non-primary business activities and functions to a third-party provider. BPO services include payroll, human resources (HR), accounting and customer/call center relations. BPO is also known as Information Technology Enabled Services (ITES).',
-              'Knowledge process outsourcing (KPO) describes the outsourcing of core information-related business activities which are competitively important or form an integral part of a company\'s value chain. KPO requires advanced analytical and technical skills as well as a high degree of expertise.']
-    }
-  ],
+  {
+    id: "audit",
+    name: "Audit &amp; Assurance",
+    icon: "service4.png",
+    iconWhite: "service4-white.png",
+    intro: "Independent assurance that strengthens governance, improves financial reporting reliability and supports regulatory compliance.",
+    items: [
+      "Statutory Audit",
+      "Tax Audit",
+      "Internal Audit",
+      "Concurrent Audit",
+      "Bank Branch Statutory Audit",
+      "Central Statutory Audit",
+      "Special and Investigative Audits",
+      "Limited Review and Interim Financial Review",
+      "Audit of Trusts, Societies and NGOs",
+      "LLP Audit",
+      "PSU and Government Audits",
+      "Revenue and Expense Audits",
+      "Fixed Asset Audit and Verification",
+      "Inventory and Physical Verification",
+      "Financial Statement Review",
+      "Certification and Assurance Assignments",
+      "Audit of Subsidiaries and Group Companies",
+      "Audit under applicable regulatory and special legislations"
+    ]
+  },
+  {
+    id: "banking",
+    name: "Banking &amp; Financial Services Audit",
+    icon: "service5.png",
+    iconWhite: "service5-white.png",
+    intro: "Specialised audit and compliance support for banks, NBFCs and financial institutions, with a focus on credit monitoring, operational controls and regulatory requirements.",
+    items: [
+      "Stock and Receivables Audit",
+      "Collection Compliance Audit",
+      "Revenue Audit",
+      "Credit Audit",
+      "Loan Account Audit",
+      "Concurrent Banking Audit",
+      "Loan Portfolio Review",
+      "End-Use Verification of Funds",
+      "Recovery and Collection Process Review",
+      "Credit Monitoring",
+      "NPA and Asset Classification Review",
+      "KYC and AML Compliance Review",
+      "Agency and Outsourcing Compliance Audit",
+      "Specialised Monitoring Assignments"
+    ]
+  },
+  {
+    id: "risk",
+    name: "Risk Advisory &amp; Governance",
+    icon: "service7.png",
+    iconWhite: "service7-white.png",
+    intro: "Practical risk and governance advice to help organisations strengthen controls, respond to change and build resilient operations.",
+    items: [
+      "Enterprise Risk Management (ERM)",
+      "Internal Financial Controls (IFC)",
+      "Internal Control System (ICS) Review",
+      "Risk Assessment and Gap Analysis",
+      "Fraud Risk Assessment",
+      "Fraud Investigation",
+      "Forensic Accounting",
+      "Process and Control Evaluation",
+      "Segregation of Duties (SoD) Assessment",
+      "Delegation of Authority (DoA) Review",
+      "Corporate Governance Advisory",
+      "SOP Development and Review",
+      "Regulatory Compliance Review"
+    ]
+  },
+  {
+    id: "business",
+    name: "Business &amp; Management Consulting",
+    icon: "service2.png",
+    iconWhite: "service2-white.png",
+    intro: "Clear analysis and practical support for better decisions, stronger performance and sustainable growth.",
+    items: [
+      "Business Advisory",
+      "Management Consulting",
+      "Process Re-engineering",
+      "Financial Planning and Analysis (FP&A)",
+      "Budgeting and Forecasting",
+      "Working Capital Management",
+      "Cost Optimisation",
+      "Profitability Analysis",
+      "Feasibility Studies",
+      "Project Reports and Financial Modelling",
+      "MIS Design and Review",
+      "Performance Management",
+      "Business Restructuring",
+      "Virtual CFO Support"
+    ]
+  },
+  {
+    id: "accounting",
+    name: "Accounting &amp; Financial Reporting",
+    icon: "service3.png",
+    iconWhite: "service3-white.png",
+    intro: "Reliable accounting and reporting support that gives leadership a clearer view of financial performance and obligations.",
+    items: [
+      "Bookkeeping and Accounting Outsourcing",
+      "Financial Statement Finalisation",
+      "Preparation of Financial Statements",
+      "Ind AS Advisory",
+      "Financial Reporting Support",
+      "Group Consolidation",
+      "Financial Analysis",
+      "Management Information Systems (MIS)",
+      "Ledger Scrutiny and Reconciliation",
+      "Accounting System Implementation",
+      "Accounting System Review"
+    ]
+  },
+  {
+    id: "corporate",
+    name: "Corporate &amp; Regulatory Services",
+    icon: "service1.png",
+    iconWhite: "service1-white.png",
+    intro: "Company, LLP and regulatory support to help businesses meet obligations and maintain sound governance.",
+    items: [
+      "Company and LLP Incorporation",
+      "ROC Compliance and Annual Filings",
+      "Corporate Law Advisory",
+      "Secretarial Compliance",
+      "Statutory Registers and Records",
+      "FEMA Compliance",
+      "FDI Compliance",
+      "Labour, PF, ESIC and MSME Compliance",
+      "Due Diligence and Governance Support"
+    ]
+  },
+  {
+    id: "transaction",
+    name: "Transaction Advisory &amp; Valuation",
+    icon: "service6.png",
+    iconWhite: "service6-white.png",
+    intro: "Independent financial insight for transactions, valuations, restructuring and funding decisions.",
+    items: [
+      "Business and Share Valuation",
+      "Financial Due Diligence",
+      "Tax Due Diligence",
+      "Mergers and Acquisitions Advisory",
+      "Transaction Structuring",
+      "Financial Restructuring",
+      "Investment and Fundraising Support",
+      "Acquisition and Divestment Support",
+      "Project Finance Advisory",
+      "Feasibility Studies and Transaction Certifications"
+    ]
+  },
+  {
+    id: "startup",
+    name: "Startup &amp; Entrepreneurial Advisory",
+    icon: "service8.png",
+    iconWhite: "service8-white.png",
+    intro: "From first structure to investor readiness, practical finance and compliance guidance for founders and growing businesses.",
+    items: [
+      "Startup Advisory",
+      "Business and Entity Structuring",
+      "Entity Selection and Formation",
+      "Financial Planning and Business Plans",
+      "Financial Projections",
+      "Fundraising and Investor Readiness",
+      "Startup Compliance",
+      "ESOP Advisory and Financial Modelling"
+    ]
+  },
+  {
+    id: "staffing",
+    name: "Manpower &amp; Staffing Solutions",
+    icon: "service9.png",
+    iconWhite: "service9-white.png",
+    intro: "Flexible deployment of finance, audit, banking and operational personnel to support ongoing and project-based work.",
+    items: [
+      "Professional Staffing Solutions",
+      "Contractual Manpower Deployment",
+      "Finance and Accounts Personnel",
+      "Audit and Compliance Professionals",
+      "Banking Operations Personnel",
+      "Field Collection and Recovery Teams",
+      "Back-office and Operational Support",
+      "Payroll and Employee Administration",
+      "Recruitment and Talent Support",
+      "Project Staffing and Workforce Coordination"
+    ]
+  }
+],
 
-  servicesIntro: 'In the form of our professional commitments to unveil the disruptions ' +
-    'and recommend the corrective and precautionary actions to the organizations we ' +
-    'contribute for a better tomorrow.',
+  servicesIntro: 'Nine connected practice areas, shaped around the needs of organisations at every stage — from independent assurance and compliance to advisory, transactions and staffing support.',
 
   /* ---- why (arc labels, in visual order left→right) ------------------- */
   why: [
@@ -191,16 +280,8 @@ window.ADCA = {
 
   /* ---- team ---------------------------------------------------------- */
   team: {
-    intro: 'Driven by the passion for quality and bedrock of professional integrity our ' +
-      'people are our underpinning strength. To ensure that we are effective and efficient ' +
-      'we have organised and maintained the functional hierarchy which leads us towards ' +
-      'shared values and principles of business conduct which helps in shaping who we are, ' +
-      'What we believe and How we deliver.',
-    intro2: 'We believe in nurturing a knowledge base that enables us to deliver premium ' +
-      'value. All our team members are top drawers after rigorous selection process and ' +
-      'they are exposed to extensive & continuous learning and development process to make ' +
-      'them the best in class. Our team is a combination of young and dynamic team of ' +
-      'qualified members and seniors & experienced professionals.',
+    intro: 'Our partners and professional teams bring together expertise across accountancy, finance, law, technology and risk. That breadth helps us support assignments across industries and the public sector.',
+    intro2: 'A dedicated learning and knowledge culture helps our people stay current and deliver clear, considered advice. We value professional integrity, collaboration and practical service to clients.',
     designations: [
       'Chartered Accountants (CA)', 'Cost &amp; Management Accountants (CMA)',
       'Company Secretaries (CS)', 'Certified Financial Analysts (CFA)',
@@ -306,7 +387,7 @@ window.ADCA = {
         { label: 'Who We Are', href: 'about.html#who' },
         { label: 'Our Team',   href: 'team.html' },
         { label: 'Our Values', href: 'values.html' } ] },
-    { key: 'services', label: 'Services',        href: 'services.html' },
+    { key: 'services', label: 'Practice Areas', href: 'services.html' },
     { key: 'network',  label: 'Our Network',     href: 'network.html' },
     { key: 'pub',      label: 'Publication',     href: 'publication.html', sub: [
         { label: 'Newsletter', href: 'publication.html#newsletter' },

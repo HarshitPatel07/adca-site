@@ -217,6 +217,12 @@
       turnkey: '<svg class="svc-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="16" height="16" rx="2"/><path d="M24 5v8m0-8-3 3m3-3 3 3M24 43v-8m0 8-3-3m3 3 3-3M5 24h8m-8 0 3-3m-3 3 3 3M43 24h-8m8 0-3-3m3 3-3 3"/></g><path d="M20 22h8M20 26h8" fill="none" stroke="#f6a12a" stroke-width="2" stroke-linecap="round"/></svg>',
       kpo: '<svg class="svc-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 25v-4a16 16 0 0 1 32 0v4M8 23a4 4 0 0 0-4 4v4a4 4 0 0 0 4 4h3V23zM40 23a4 4 0 0 1 4 4v4a4 4 0 0 1-4 4h-3V23zM37 35c-2 4-6 6-12 6"/></g><circle cx="24" cy="18" r="6" fill="none" stroke="#f6a12a" stroke-width="2.2"/><path d="M24 15v6m2-5c-.8-1.4-3.8-1.1-3.8.4s3.8 1.2 3.8 3.2c0 1.5-2.7 2-4 .8" fill="none" stroke="#f6a12a" stroke-width="1.6" stroke-linecap="round"/></svg>'
     };
+    icons.banking = icons.accounting;
+    icons.risk = icons.forensic;
+    icons.business = icons.management;
+    icons.transaction = icons.taxation;
+    icons.startup = icons.corporate;
+    icons.staffing = icons.kpo;
     return icons[id] || icons.audit;
   }
 
