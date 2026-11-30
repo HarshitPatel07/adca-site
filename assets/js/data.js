@@ -58,9 +58,9 @@ window.ADCA = {
 
   /* ---- counters (home) ----------------------------------------------- */
   stats: [
-    { n: 66, suffix: '', label: 'Years of Practice' },
-    { n: 9,  suffix: '', label: 'Practice Areas' },
-    { n: 8,  suffix: '', label: 'Offices Across India' }
+    { n: 1960, suffix: '', label: 'Founded' },
+    { n: 9,    suffix: '', label: 'Practice Areas' },
+    { n: 8,    suffix: '', label: 'Office Locations' }
   ],
 
   /* ---- about (home + about page) ------------------------------------- */

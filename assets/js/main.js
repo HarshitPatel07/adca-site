@@ -200,7 +200,7 @@
 
   function renderSeal() {
     var el = $('#seal-years');
-    if (el) el.textContent = (new Date().getFullYear() - D.firm.founded) + ' Years';
+    if (el) el.textContent = String(D.firm.founded);
   }
 
   /* ======================================================================
