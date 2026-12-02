@@ -106,3 +106,33 @@
   border-radius:4px 14px 4px 4px!important;
   box-shadow:0 24px 58px rgba(0,20,10,.24)!important
 }
+
+
+/* Homepage hero: keep the full reception image visible and place a light, compact caption on the right. */
+.hero .slide-img{
+  left:0!important;right:0!important;width:100%!important;
+  object-fit:cover!important;object-position:center center!important;
+}
+.hero .slide::after{
+  background:linear-gradient(90deg,rgba(0,25,14,.08) 0%,rgba(0,25,14,.02) 45%,rgba(0,25,14,.34) 100%)!important;
+}
+.hero .slide-caption{
+  justify-content:flex-end!important;
+  padding:0 max(4%,calc((100% - 1240px)/2))!important;
+}
+.hero .slide-caption .container{
+  width:min(470px,42vw)!important;max-width:470px!important;
+  margin:0!important;padding:30px 34px 32px!important;
+  background:rgba(255,255,255,.68)!important;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  border:1px solid rgba(255,255,255,.72)!important;
+  border-left:3px solid #f6a12a!important;
+  border-radius:8px!important;
+  box-shadow:0 18px 42px rgba(0,20,10,.18)!important;
+}
+.hero .slide-caption h2{max-width:15ch!important;font-size:clamp(30px,3.5vw,50px)!important}
+.hero .slide-caption p{font-size:16px!important;max-width:38ch!important}
+@media(max-width:860px){
+  .hero .slide-caption{justify-content:center!important;padding:0 5%!important}
+  .hero .slide-caption .container{width:min(520px,92vw)!important;max-width:none!important;padding:26px 28px 28px!important;background:rgba(255,255,255,.78)!important}
+}
