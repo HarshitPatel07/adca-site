@@ -183,3 +183,13 @@
 /* Keep the hit area visually neutral; selection styling belongs to the icon badge. */
 .why-point.is-active{border:0;background:transparent;box-shadow:none;transform:translate(-50%,-50%)}
 .why-point:hover:not(.is-active){border-color:transparent;transform:translate(-50%,-50%)}
+
+
+/* Auto-rotate the orbit while the matching insight card advances on the right. */
+.why-circle__nodes{
+  animation:why-orbit-turn 34s linear infinite;
+  transform-origin:50% 50%;
+  will-change:transform;
+}
+@keyframes why-orbit-turn{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.why-circle:hover .why-circle__nodes,.why-circle:focus-within .why-circle__nodes{animation-play-state:paused}

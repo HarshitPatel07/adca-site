@@ -290,11 +290,14 @@
       'Our team brings audit, tax, advisory and consulting experience together, so clients can get coordinated support as their needs change.',
       'Eight offices connect clients with local teams and a broader network of professionals across India.',
       'Focused scopes and practical recommendations keep advice useful, clear and mindful of value.',
-      'More than 300 professionals and staff support work across the firm’s services and offices.',
+      'Our professionals and staff support work across the firm’s practice areas and offices.',
       'We take time to understand each business and shape advice around its priorities and context.',
       'Clear communication and an approachable team make it easier to move from questions to next steps.'
     ];
     var detailTimer;
+    var rotationTimer;
+    var activeIndex = 0;
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
 
     function labelFor(item) {
       return item.text.replace('<br>', ' ').replace(/&amp;/g, '&');
@@ -302,6 +305,7 @@
     function select(index, animate) {
       var item = D.why[index];
       if (!item) return;
+      activeIndex = index;
       nodes.querySelectorAll('[data-why-index]').forEach(function (button, n) {
         var active = n === index;
         button.classList.toggle('is-active', active);
@@ -353,10 +357,29 @@
       buttons[next].focus();
       select(next, true);
     });
+    function stopRotation() {
+      window.clearInterval(rotationTimer);
+      rotationTimer = null;
+    }
+    function startRotation() {
+      stopRotation();
+      if (reduceMotion || D.why.length < 2) return;
+      rotationTimer = window.setInterval(function () {
+        select((activeIndex + 1) % D.why.length, true);
+      }, 4800);
+    }
+    circle.addEventListener('mouseenter', stopRotation);
+    circle.addEventListener('mouseleave', startRotation);
+    insight.addEventListener('mouseenter', stopRotation);
+    insight.addEventListener('mouseleave', startRotation);
+    circle.addEventListener('focusin', stopRotation);
+    circle.addEventListener('focusout', startRotation);
+
     select(0, false);
+    startRotation();
 
     if ('IntersectionObserver' in window &&
-        !window.matchMedia('(prefers-reduced-motion:reduce)').matches) {
+        !reduceMotion) {
       var revealCircle = new IntersectionObserver(function (entries) {
         if (!entries[0].isIntersecting) return;
         circle.classList.add('is-in');
