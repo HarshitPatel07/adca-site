@@ -136,3 +136,7 @@
   .hero .slide-caption{justify-content:center!important;padding:0 5%!important}
   .hero .slide-caption .container{width:min(520px,92vw)!important;max-width:none!important;padding:26px 28px 28px!important;background:rgba(255,255,255,.78)!important}
 }
+
+
+/* TEMP CHECK: hide hero copy until the user says reset. */
+.hero .slide-caption .container{display:none!important}
