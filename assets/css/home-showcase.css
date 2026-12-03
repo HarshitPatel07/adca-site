@@ -386,3 +386,11 @@
   .home-publication-topics li{min-height:0}
   .home-publication-stamp{width:60px;height:60px}
 }
+
+
+/* Keep the newsletter artwork crisp at every size */
+.home-feature-row--publication .home-feature-vector{
+  filter:none;
+  image-rendering:auto;
+  shape-rendering:geometricPrecision;
+}
