@@ -143,3 +143,25 @@
   .hero .slides{height:clamp(480px,33.333vw,720px)!important}
   .hero .slide-img{object-fit:cover!important;object-position:center center!important}
 }
+
+/* Refined hero composition: keep the office photo dominant and the copy panel compact. */
+@media (min-width:861px){
+  .hero .slide-caption .container{
+    box-sizing:border-box!important;
+    width:min(430px,34vw)!important;
+    max-width:430px!important;
+    padding:28px 30px 30px!important;
+  }
+  .hero .slide-caption h2{
+    max-width:12ch!important;
+    font-size:clamp(28px,3.05vw,44px)!important;
+    line-height:1.08!important;
+  }
+  .hero .slide-caption p{
+    max-width:32ch!important;
+    font-size:15px!important;
+    line-height:1.5!important;
+    margin-top:14px!important;
+  }
+  .hero .slide-caption .btn{margin-top:20px!important}
+}
