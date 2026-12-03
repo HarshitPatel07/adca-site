@@ -247,3 +247,6 @@
 
 /* Fill the reader frame while preserving the vector's crisp rendering */
 .magazine-preview-vector{object-fit:cover;object-position:center}
+
+
+.magazine-preview-spread{grid-template-columns:1fr}
