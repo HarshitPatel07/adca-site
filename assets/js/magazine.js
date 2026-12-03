@@ -77,7 +77,7 @@
 
   pageFlip.on('init', function () {
     isReady = true;
-    pageFlip.turnToPage(1);
+    pageFlip.turnToPage(0);
     updateSpread(pageFlip.getCurrentPageIndex());
     if (pendingOpen) openMagazine();
   });
