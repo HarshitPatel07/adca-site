@@ -232,7 +232,7 @@
 @media (min-width:601px){
   .why-circle.is-in .why-point{
     animation-name:why-point-in,why-counter-turn!important;
-    animation-duration:.42s,64s!important;
+    animation-duration:.42s,24s!important;
     animation-timing-function:ease,linear!important;
     animation-iteration-count:1,infinite!important;
     animation-fill-mode:both,none!important;
