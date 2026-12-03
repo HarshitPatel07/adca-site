@@ -250,3 +250,7 @@
 
 
 .magazine-preview-spread{grid-template-columns:1fr}
+
+
+.magazine-reader-stage--inline{aspect-ratio:1120 / 680}
+.magazine-preview-vector{object-fit:contain}
