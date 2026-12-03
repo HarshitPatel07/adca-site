@@ -265,3 +265,6 @@
   aspect-ratio:1120 / 680;
 }
 .magazine-preview-vector{height:100%}
+
+
+.magazine-reader-stage--inline{align-items:start;justify-items:center}
