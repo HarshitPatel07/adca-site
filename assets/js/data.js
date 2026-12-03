@@ -50,7 +50,7 @@ window.ADCA = {
 
   /* ---- hero slider --------------------------------------------------- */
   slides: [
-    { img: 'assets/img/hero-office-ultrawide.jpg',
+    { img: 'assets/img/hero-office.png',
       h: 'Practical advice for <span>business at every stage</span>',
       p: 'Audit, tax, assurance and business advisory for organisations across India.',
       cta: 'Who We Are', href: 'about.html#who' }
