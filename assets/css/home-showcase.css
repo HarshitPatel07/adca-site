@@ -200,3 +200,16 @@
   box-shadow:0 22px 46px rgba(7,63,41,.18);
 }
 .home-feature-row--publication .home-feature-vector{filter:saturate(1.06) contrast(1.03)}
+
+/* Refined open-book treatment for the newsletter visual */
+.home-feature-row--publication .home-feature-visual--newsletter{
+  padding:18px;
+  background:linear-gradient(135deg,#eaf4ed 0%,#fff8e7 100%);
+  border-color:rgba(0,104,59,.18);
+}
+.home-feature-row--publication .home-feature-vector{
+  width:100%;
+  max-width:none;
+  border-radius:12px;
+  filter:drop-shadow(0 12px 14px rgba(5,61,38,.15));
+}
