@@ -254,3 +254,6 @@
 
 .magazine-reader-stage--inline{aspect-ratio:1120 / 680}
 .magazine-preview-vector{object-fit:contain}
+
+
+.magazine-reader-stage--inline{height:auto!important;aspect-ratio:1120 / 680!important}
