@@ -223,3 +223,23 @@
   .magazine-reader-stage--inline.is-closing .magazine-cover-trigger,
   .magazine-reader-stage--inline.is-back-cover .magazine-back-cover img{animation-duration:.01ms}
 }
+
+
+/* Crisp vector opening spread for the inline reader preview */
+.magazine-preview-spread{
+  display:grid;
+  place-items:center;
+  aspect-ratio:1.414;
+  background:#063e2a;
+}
+.magazine-preview-vector{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  image-rendering:auto;
+  shape-rendering:geometricPrecision;
+  user-select:none;
+  -webkit-user-drag:none;
+}
+.magazine-preview-spread:after{display:none}
