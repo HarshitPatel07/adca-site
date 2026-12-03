@@ -136,3 +136,10 @@
   .hero .slide-caption{justify-content:center!important;padding:0 5%!important}
   .hero .slide-caption .container{width:min(520px,92vw)!important;max-width:none!important;padding:26px 28px 28px!important;background:rgba(255,255,255,.78)!important}
 }
+
+
+/* Keep the high-resolution office panorama fully visible in the desktop hero. */
+@media (min-width:861px){
+  .hero .slides{height:clamp(480px,33.333vw,720px)!important}
+  .hero .slide-img{object-fit:cover!important;object-position:center center!important}
+}
