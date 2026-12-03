@@ -177,10 +177,7 @@
 .home-feature-row--publication{
   position:relative;
   overflow:hidden;
-  background:
-    radial-gradient(circle at 7% 18%,rgba(232,146,25,.18) 0 2px,transparent 2.5px 100%),
-    radial-gradient(circle at 92% 84%,rgba(0,104,59,.12) 0 1px,transparent 1.5px 100%),
-    linear-gradient(120deg,#eef6f0 0%,#fbf7ed 52%,#f3f7f2 100%);
+  background:linear-gradient(120deg,#eef6f0 0%,#fbf7ed 52%,#f3f7f2 100%);
   border-top:1px solid rgba(0,104,59,.14);
   border-bottom:1px solid rgba(0,104,59,.14);
 }
