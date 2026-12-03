@@ -257,3 +257,11 @@
 
 
 .magazine-reader-stage--inline{height:auto!important;aspect-ratio:1120 / 680!important}
+
+
+.magazine-cover-intro,.magazine-cover-trigger,.magazine-preview-spread{
+  height:auto!important;
+  min-height:0;
+  aspect-ratio:1120 / 680;
+}
+.magazine-preview-vector{height:100%}
