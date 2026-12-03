@@ -200,3 +200,10 @@
   transform-origin:50% 50%;
   will-change:transform;
 }
+
+
+/* Keep orbiting icons upright and synchronize the selected point with the top position. */
+.why-circle.is-in .why-point{
+  animation:why-point-in .55s ease both,why-counter-turn 24s linear infinite!important;
+  animation-delay:calc(var(--point-index,0) * 75ms),0s!important;
+}

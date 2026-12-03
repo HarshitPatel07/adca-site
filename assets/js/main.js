@@ -365,7 +365,8 @@
       stopRotation();
       if (reduceMotion || D.why.length < 2) return;
       rotationTimer = window.setInterval(function () {
-        select((activeIndex + 1) % D.why.length, true);
+        // Clockwise orbit: the previous point is the one arriving at the top.
+        select((activeIndex + D.why.length - 1) % D.why.length, true);
       }, 4000);
     }
     circle.addEventListener('focusin', stopRotation);
