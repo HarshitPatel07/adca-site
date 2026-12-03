@@ -192,4 +192,11 @@
   will-change:transform;
 }
 @keyframes why-orbit-turn{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-.why-circle:hover .why-circle__nodes,.why-circle:focus-within .why-circle__nodes{animation-play-state:paused}
+
+
+/* Visible planet orbit: every icon moves around the fixed center at a readable speed. */
+.why-circle.is-in .why-circle__nodes{
+  animation:why-orbit-turn 24s linear infinite!important;
+  transform-origin:50% 50%;
+  will-change:transform;
+}

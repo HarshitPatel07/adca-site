@@ -366,12 +366,8 @@
       if (reduceMotion || D.why.length < 2) return;
       rotationTimer = window.setInterval(function () {
         select((activeIndex + 1) % D.why.length, true);
-      }, 4800);
+      }, 4000);
     }
-    circle.addEventListener('mouseenter', stopRotation);
-    circle.addEventListener('mouseleave', startRotation);
-    insight.addEventListener('mouseenter', stopRotation);
-    insight.addEventListener('mouseleave', startRotation);
     circle.addEventListener('focusin', stopRotation);
     circle.addEventListener('focusout', startRotation);
 
