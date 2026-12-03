@@ -227,3 +227,15 @@
 .why-point:nth-child(4){left:50%!important;top:92%!important}
 .why-point:nth-child(5){left:13.6%!important;top:71%!important}
 .why-point:nth-child(6){left:13.6%!important;top:29%!important}
+
+/* Keep orbit icons and labels upright while the orbit rotates. */
+@media (min-width:601px){
+  .why-circle.is-in .why-point{
+    animation-name:why-point-in,why-counter-turn!important;
+    animation-duration:.42s,64s!important;
+    animation-timing-function:ease,linear!important;
+    animation-iteration-count:1,infinite!important;
+    animation-fill-mode:both,none!important;
+    animation-delay:calc(var(--point-index,0) * 55ms),0s!important;
+  }
+}
