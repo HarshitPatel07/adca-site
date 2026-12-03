@@ -187,7 +187,7 @@
 
 /* Auto-rotate the orbit while the matching insight card advances on the right. */
 .why-circle__nodes{
-  animation:why-orbit-turn 34s linear infinite;
+  animation:none;
   transform-origin:50% 50%;
   will-change:transform;
 }
