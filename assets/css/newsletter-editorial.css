@@ -243,3 +243,7 @@
   -webkit-user-drag:none;
 }
 .magazine-preview-spread:after{display:none}
+
+
+/* Fill the reader frame while preserving the vector's crisp rendering */
+.magazine-preview-vector{object-fit:cover;object-position:center}
