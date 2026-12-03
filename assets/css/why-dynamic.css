@@ -193,3 +193,25 @@
 }
 @keyframes why-orbit-turn{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 .why-circle:hover .why-circle__nodes,.why-circle:focus-within .why-circle__nodes{animation-play-state:paused}
+
+
+/* Fixed top selection: the orbit rotates beneath one stable selection position. */
+.why-circle__nodes{
+  animation:why-orbit-anchor 28.8s linear infinite!important;
+  transform-origin:50% 50%;
+}
+@keyframes why-orbit-anchor{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.why-circle__selection{
+  position:absolute;z-index:3;left:50%;top:8%;width:88px;height:88px;
+  transform:translate(-50%,-50%);border:2px solid #f6a12a;border-radius:50%;
+  box-shadow:0 0 0 7px rgba(246,161,42,.12),0 0 0 12px rgba(246,161,42,.035);
+  pointer-events:none;animation:why-selection-pulse 2.4s ease-in-out infinite;
+}
+.why-circle__selection::after{content:"";position:absolute;inset:-9px;border:1px solid rgba(0,86,42,.18);border-radius:50%}
+.why-point.is-active{border:1px solid #dbe6dd;background:linear-gradient(145deg,#fff,#f8faf7);box-shadow:0 8px 20px rgba(20,58,35,.08);transform:translate(-50%,-50%)}
+.why-point.is-active .why-point__halo{border-color:transparent;transform:none}
+.why-point.is-active .why-point__badge{border:1px solid #dbe6dd;background:linear-gradient(145deg,#fff,#f8faf7);box-shadow:0 8px 20px rgba(20,58,35,.08);transform:none}
+.why-point.is-active img{transform:none}
+@keyframes why-selection-pulse{0%,100%{box-shadow:0 0 0 7px rgba(246,161,42,.12),0 0 0 12px rgba(0,86,42,.035)}50%{box-shadow:0 0 0 10px rgba(246,161,42,.18),0 0 0 17px rgba(0,86,42,.025)}}
+@media(max-width:700px){.why-circle__selection{width:62px;height:62px;top:8%}}
+@media(prefers-reduced-motion:reduce){.why-circle__nodes{animation:none!important}.why-circle__selection{animation:none}}
