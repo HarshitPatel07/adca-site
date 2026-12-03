@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="assets/css/polish.css?v=3">
 <link rel="stylesheet" href="assets/css/header-fix.css?v=2">
 <link rel="stylesheet" href="assets/css/why-dynamic.css?v=22">
-<link rel="stylesheet" href="assets/css/home-showcase.css?v=6">
+<link rel="stylesheet" href="assets/css/home-showcase.css?v=7">
 </head>
 <body data-page="home">
 
@@ -117,7 +117,7 @@
 </section>
 
 <!-- ===================== NETWORK ===================== -->
-<section class="home-feature-row home-feature-row--tint" aria-labelledby="home-network-title">
+<section class="home-feature-row home-feature-row--tint home-feature-row--network" aria-labelledby="home-network-title">
   <div class="container home-feature-grid">
     <div class="home-feature-copy">
       <p class="home-feature-eyebrow">Our network</p>
@@ -126,8 +126,34 @@
       <div class="home-feature-meta"><span>8 office locations</span><span>Pan-India reach</span></div>
       <a class="home-feature-link" href="network.html">Explore our network <span aria-hidden="true">→</span></a>
     </div>
-    <div class="home-feature-visual home-feature-visual--network" aria-hidden="true">
-      <div class="home-feature-network-core"><strong>8</strong><span>Office locations</span><small>Connected across India</small></div>
+    <div class="home-feature-visual home-feature-visual--network" aria-label="Eight office locations across India">
+      <div class="home-network-panel">
+        <div class="home-network-panel__top"><span>OUR NETWORK</span><span>08 LOCATIONS</span></div>
+        <svg class="home-network-svg" viewBox="0 0 760 380" role="img" aria-label="Connected office locations in Delhi, Jaipur, Ahmedabad, Vapi, Hyderabad, Chennai, Mumbai and Kolkata">
+          <defs>
+            <radialGradient id="network-hub" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#0c6c45"/><stop offset="1" stop-color="#063d28"/></radialGradient>
+          </defs>
+          <g class="home-network-routes" fill="none" stroke="#8bc9aa" stroke-width="1.6" stroke-dasharray="5 7" opacity=".7">
+            <path d="M380 190 300 52M380 190 170 112M380 190 112 215M380 190 230 318M380 190 390 330M380 190 560 318M380 190 650 215M380 190 610 82"/>
+          </g>
+          <circle class="home-network-orbit" cx="380" cy="190" r="142" fill="none" stroke="#7ebf9e" stroke-width="1" opacity=".3"/>
+          <circle class="home-network-orbit" cx="380" cy="190" r="83" fill="none" stroke="#f2a329" stroke-width="1" opacity=".4"/>
+          <circle cx="380" cy="190" r="58" fill="url(#network-hub)" stroke="#f2a329" stroke-width="2"/>
+          <text x="380" y="188" text-anchor="middle" class="home-network-number">8</text>
+          <text x="380" y="211" text-anchor="middle" class="home-network-hub-label">OFFICES</text>
+          <g class="home-network-nodes" fill="#f2a329" stroke="#fff" stroke-width="3">
+            <circle cx="300" cy="52" r="9"/><circle cx="170" cy="112" r="9"/><circle cx="112" cy="215" r="9"/><circle cx="230" cy="318" r="9"/>
+            <circle cx="390" cy="330" r="9"/><circle cx="560" cy="318" r="9"/><circle cx="650" cy="215" r="9"/><circle cx="610" cy="82" r="9"/>
+          </g>
+          <g class="home-network-city" fill="#fff" font-family="Saira,Arial,sans-serif" font-size="16" font-weight="600">
+            <text x="300" y="30" text-anchor="middle">Delhi</text><text x="170" y="92" text-anchor="middle">Jaipur</text>
+            <text x="112" y="246" text-anchor="middle">Ahmedabad</text><text x="230" y="350" text-anchor="middle">Vapi</text>
+            <text x="390" y="366" text-anchor="middle">Hyderabad</text><text x="560" y="350" text-anchor="middle">Chennai</text>
+            <text x="650" y="246" text-anchor="middle">Mumbai</text><text x="610" y="60" text-anchor="middle">Kolkata</text>
+          </g>
+        </svg>
+        <div class="home-network-panel__foot"><span>Partner offices</span><span>One connected team</span></div>
+      </div>
     </div>
   </div>
 </section>
