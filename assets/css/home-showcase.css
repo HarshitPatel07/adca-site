@@ -258,3 +258,37 @@
   .home-network-panel{min-height:295px}
   .home-network-city{font-size:14px}
 }
+
+
+/* Stable neutral treatment for the new Network section */
+.home-feature-row--network{
+  background-color:#f3f6f1 !important;
+  background-image:none !important;
+}
+.home-feature-row--network .home-feature-visual--network{
+  background:#f8faf6;
+  color:#163c2b;
+  border:1px solid rgba(0,104,59,.18);
+  box-shadow:0 18px 40px rgba(17,57,38,.09);
+}
+.home-feature-row--network .home-network-panel__top{
+  color:#426052;
+}
+.home-feature-row--network .home-network-panel__top span:last-child{
+  color:#d98114;
+}
+.home-feature-row--network .home-network-panel__foot{
+  color:#5b7065;
+  border-top-color:rgba(0,104,59,.14);
+}
+.home-feature-row--network .home-network-number{
+  fill:#00683b;
+}
+.home-feature-row--network .home-network-hub-label{
+  fill:#315845;
+}
+.home-feature-row--network .home-network-city{
+  fill:#315845;
+  stroke:#f8faf6;
+  stroke-width:5px;
+}
