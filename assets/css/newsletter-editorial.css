@@ -268,3 +268,139 @@
 
 
 .magazine-reader-stage--inline{align-items:start;justify-items:center}
+
+
+/* Issue archive */
+.publication-archive{
+  margin-top:clamp(42px,6vw,78px);
+  padding:clamp(30px,4vw,52px);
+  border:1px solid rgba(7,72,46,.14);
+  border-radius:24px;
+  background:#f7f9f5;
+}
+.publication-archive__head{
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(240px,.85fr);
+  gap:28px;
+  align-items:end;
+  margin-bottom:30px;
+}
+.publication-archive__eyebrow{
+  margin:0 0 12px;
+  color:#e6931d;
+  font:700 12px/1.2 "Saira",sans-serif;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+}
+.publication-archive__head h2{
+  margin:0;
+  max-width:650px;
+  color:#0b3424;
+  font:700 clamp(30px,4vw,54px)/.98 "Saira",sans-serif;
+  letter-spacing:-.035em;
+}
+.publication-archive__head h2 span{color:#df8b18}
+.publication-archive__intro{
+  margin:0;
+  max-width:360px;
+  justify-self:end;
+  color:#536a60;
+  font:400 16px/1.65 "Lato",sans-serif;
+}
+.publication-archive__grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+.publication-issue-card{
+  overflow:hidden;
+  border:1px solid rgba(7,72,46,.14);
+  border-radius:18px;
+  background:#fff;
+  box-shadow:0 10px 30px rgba(7,72,46,.06);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.publication-issue-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(230,147,29,.6);
+  box-shadow:0 16px 34px rgba(7,72,46,.12);
+}
+.publication-issue-card a{
+  display:block;
+  height:100%;
+  padding:14px 14px 18px;
+  color:inherit;
+  text-decoration:none;
+}
+.publication-issue-card__cover{
+  position:relative;
+  overflow:hidden;
+  aspect-ratio:1.42/1;
+  border-radius:12px;
+  background:#071e43;
+}
+.publication-issue-card__cover:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(120deg,transparent 52%,rgba(255,255,255,.2));
+  pointer-events:none;
+}
+.publication-issue-card__cover img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.publication-issue-card__badge{
+  position:absolute;
+  left:12px;
+  bottom:12px;
+  z-index:1;
+  padding:6px 10px;
+  border-radius:999px;
+  background:#f6a12a;
+  color:#0b3424;
+  font:700 11px/1 "Saira",sans-serif;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+}
+.publication-issue-card__meta{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  margin:16px 2px 8px;
+  color:#718178;
+  font:700 11px/1.2 "Saira",sans-serif;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+.publication-issue-card h3{
+  margin:0 2px 16px;
+  color:#0b3424;
+  font:700 23px/1.1 "Saira",sans-serif;
+}
+.publication-issue-card__link{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  color:#087443;
+  font:700 14px/1.2 "Saira",sans-serif;
+}
+.publication-issue-card__link span{
+  color:#df8b18;
+  font-size:20px;
+  line-height:.8;
+  transition:transform .2s ease;
+}
+.publication-issue-card:hover .publication-issue-card__link span{transform:translateX(4px)}
+@media(max-width:760px){
+  .publication-archive{padding:24px 18px;border-radius:18px}
+  .publication-archive__head{grid-template-columns:1fr;gap:14px;margin-bottom:22px}
+  .publication-archive__intro{justify-self:start;max-width:520px}
+  .publication-archive__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+  .publication-archive__grid{grid-template-columns:1fr}
+  .publication-issue-card__cover{aspect-ratio:1.5/1}
+}
