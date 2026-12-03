@@ -58,7 +58,7 @@ window.ADCA = {
 
   /* ---- counters (home) ----------------------------------------------- */
   stats: [
-    { n: 1960, suffix: '', label: 'Founded' },
+    { n: 66,   suffix: '', label: 'Years of Experience' },
     { n: 500,  suffix: '+', label: 'Staff' },
     { n: 8,    suffix: '', label: 'Office Locations' }
   ],
