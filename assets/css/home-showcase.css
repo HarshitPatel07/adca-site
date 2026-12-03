@@ -172,3 +172,34 @@
   .home-feature-visual--photo img{min-height:240px}
   .home-feature-spread{height:210px}
 }
+
+/* Newsletter editorial band — scoped to the new homepage section only */
+.home-feature-row--publication{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 7% 18%,rgba(232,146,25,.18) 0 2px,transparent 2.5px 100%),
+    radial-gradient(circle at 92% 84%,rgba(0,104,59,.12) 0 1px,transparent 1.5px 100%),
+    linear-gradient(120deg,#eef6f0 0%,#fbf7ed 52%,#f3f7f2 100%);
+  border-top:1px solid rgba(0,104,59,.14);
+  border-bottom:1px solid rgba(0,104,59,.14);
+}
+.home-feature-row--publication:before,
+.home-feature-row--publication:after{
+  content:"";
+  position:absolute;
+  width:360px;
+  height:360px;
+  border:1px solid rgba(0,104,59,.1);
+  border-radius:50%;
+  pointer-events:none;
+}
+.home-feature-row--publication:before{left:-245px;top:-225px}
+.home-feature-row--publication:after{right:-250px;bottom:-250px}
+.home-feature-row--publication .home-feature-grid{position:relative;z-index:1}
+.home-feature-row--publication .home-feature-eyebrow{color:#00683b}
+.home-feature-row--publication .home-feature-visual--newsletter{
+  border:1px solid rgba(0,104,59,.2);
+  box-shadow:0 22px 46px rgba(7,63,41,.18);
+}
+.home-feature-row--publication .home-feature-vector{filter:saturate(1.06) contrast(1.03)}
