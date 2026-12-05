@@ -17,15 +17,14 @@ window.ADCA = {
     name: 'Agarwal & Dhandhania',
     tagline: 'Chartered Accountants',
     founded: 1960,
-    // Head office. NOTE: the live site prints two different pincodes for this
-    // same address — 395017 on the home page, 395002 on the network/contact
-    // pages. 395017 is used here; correct it in one place if 395002 is right.
+    // Head office address verified against the supplied profile and live
+    // network/contact pages.
     address: '204-205, SNS Interio, 4th Floor, Bhatar Althan Road, ' +
              'Nr Gujarat Gas Pump, Surat-395002 (Gujarat).',
     phone: '0261-2269131',
     phoneHref: 'tel:02612269131',
     email: 'connect@adcaindia.com',
-    hours: 'Monday to Saturday, 10:30 am – 7:00 pm'
+    hours: ''
   },
 
   /* ---- social accounts ------------------------------------------------
