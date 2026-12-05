@@ -21,7 +21,7 @@ window.ADCA = {
     // same address — 395017 on the home page, 395002 on the network/contact
     // pages. 395017 is used here; correct it in one place if 395002 is right.
     address: '204-205, SNS Interio, 4th Floor, Bhatar Althan Road, ' +
-             'Nr Gujarat Gas Pump, Surat-395017 (Gujarat).',
+             'Nr Gujarat Gas Pump, Surat-395002 (Gujarat).',
     phone: '0261-2269131',
     phoneHref: 'tel:02612269131',
     email: 'connect@adcaindia.com',
@@ -67,9 +67,9 @@ window.ADCA = {
   about: {
     heading: ['ABOUT', 'AGARWAL & DHANDHANIA'],
     paras: [
-      'Founded in 1960, Agarwal & Dhandhania is a chartered accountancy and advisory firm serving organisations across India.',
-      'From audit and tax, the practice has grown to cover assurance, banking and financial services, risk and governance, accounting, corporate compliance, transactions, startup advisory and staffing.',
-      'Our teams combine technical knowledge with practical execution to help clients meet obligations, manage risk and make well-informed business decisions.'
+      'Founded in 1960, Agarwal & Dhandhania began with high-quality audit and income-tax advisory services for organisations in Western India.',
+      'Over time, the firm expanded into management consultancy, corporate advisory, attestation, accounting and taxation advice for organisations in both the private and public sectors.',
+      'Our broad-based approach brings together information and risk management, tax planning, strategic financial advice and business-operations design, with professional, innovative and personalised service.'
     ]
   },
 
@@ -266,7 +266,7 @@ window.ADCA = {
   }
 ],
 
-  servicesIntro: 'Nine connected practice areas, shaped around the needs of organisations at every stage — from independent assurance and compliance to advisory, transactions and staffing support.',
+  servicesIntro: 'Our professional commitments help organisations identify disruptions and choose corrective and precautionary actions. These practice areas bring together assurance, banking and financial services audit, risk and governance, consulting, accounting, corporate and regulatory support, transaction advisory, startup advisory and manpower solutions.',
 
   /* ---- why (arc labels, in visual order left→right) ------------------- */
   why: [
@@ -280,7 +280,7 @@ window.ADCA = {
 
   /* ---- team ---------------------------------------------------------- */
   team: {
-    intro: 'Our partners and professional teams bring together expertise across accountancy, finance, law, technology and risk. That breadth helps us support assignments across industries and the public sector.',
+    intro: 'Our people are our underpinning strength. The firm profile describes seven partners handling operations PAN India, supported by more than 300 professionals and support staff across accountancy, finance, law, technology and risk.',
     intro2: 'A dedicated learning and knowledge culture helps our people stay current and deliver clear, considered advice. We value professional integrity, collaboration and practical service to clients.',
     designations: [
       'Chartered Accountants (CA)', 'Cost &amp; Management Accountants (CMA)',
@@ -308,13 +308,9 @@ window.ADCA = {
 
 
   /* ---- publications -------------------------------------------------- */
-  publicationIntro: 'Our wide and extensive range of publications includes Expert Advice on ' +
-    'Implications of Union Budget, Monthly Banking Newsletter, Articles magazine called as ' +
-    'Knowledge Hub and other publications in relation with the current and economic affairs ' +
-    'of our nation. The making of Budget Publication is in itself a vital specimen ' +
-    'representing team work and the level of competent expertise on varied subject matters. ' +
-    'We release our Union Budget Publication by the following day of announcement of Budget ' +
-    'with all the analysis in a concrete and precise manner.',
+  publicationIntro: 'Our publications share timely updates on economic and legal developments affecting ' +
+    'trade and industry. They include Union Budget analysis, banking updates, Knowledge Hub ' +
+    'articles and other material on current economic affairs, prepared in a concise and practical format.',
   budgets: [
     { label: 'Budget 2025-2026',           slug: 'budget-2025-2026' , file: 'assets/pdf/budget-2025-2026.pdf' },
     { label: 'Budget 2024-2025',           slug: 'budget-2024-25' , file: 'assets/pdf/budget-2024-25.pdf' },
