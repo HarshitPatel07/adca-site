@@ -214,19 +214,28 @@
         </div>
         <p>The official ADCA profile describes work for diverse organisations in both the private and public sectors, with reach across diversified sectors of the economy.</p>
       </div>
-      <div class="industry-grid industry-grid--sectors" aria-label="Sectors named on the official ADCA website">
-        <article class="industry-card">
+      <div class="industry-grid industry-grid--sectors" data-sector-grid aria-label="Sectors named on the official ADCA website">
+        <article class="industry-card" data-sector-card data-sector-index="01" role="button" tabindex="0" aria-pressed="false">
           <span class="industry-card__icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 38V12h32v26M14 18h5m10 0h5M14 24h5m10 0h5M14 30h5m10 0h5M5 38h38"/><path d="M18 12V7h12v5"/></svg></span>
           <div><h3>Private sector</h3><p>ADCA’s official profile names private organisations among the organisations it serves.</p></div>
         </article>
-        <article class="industry-card">
+        <article class="industry-card" data-sector-card data-sector-index="02" role="button" tabindex="0" aria-pressed="false">
           <span class="industry-card__icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 38h34M10 34h28M14 30h20M18 26h12M22 22h4"/><path d="M8 38 24 8l16 30"/></svg></span>
           <div><h3>Public sector</h3><p>Corporate advisory and related services extend to organisations in the public arena.</p></div>
         </article>
-        <article class="industry-card">
+        <article class="industry-card" data-sector-card data-sector-index="03" role="button" tabindex="0" aria-pressed="false">
           <span class="industry-card__icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c5 5 8 11 8 17s-3 12-8 17c-5-5-8-11-8-17s3-12 8-17zM12 13c7 4 17 4 24 0M12 35c7-4 17-4 24 0"/></svg></span>
           <div><h3>Diversified sectors of the economy</h3><p>The official site describes ADCA’s reach across diversified sectors without publishing a fixed industry list.</p></div>
         </article>
+      </div>
+      <div class="sector-detail" data-sector-detail aria-live="polite">
+        <span class="sector-detail__index" data-sector-detail-index>01 / 03</span>
+        <div class="sector-detail__copy">
+          <p class="sector-detail__eyebrow">Selected sector</p>
+          <h3 data-sector-detail-title>Private sector</h3>
+          <p data-sector-detail-copy>ADCA’s official profile names private organisations among the organisations it serves.</p>
+        </div>
+        <span class="sector-detail__cue" aria-hidden="true">↗</span>
       </div>
     </div>
   </section>
@@ -388,6 +397,46 @@
   }
 })();
 </script>
+
+<script>
+(function(){
+  var grid = document.querySelector('[data-sector-grid]');
+  if (!grid) return;
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('[data-sector-card]'));
+  var detail = document.querySelector('[data-sector-detail]');
+  var title = document.querySelector('[data-sector-detail-title]');
+  var copy = document.querySelector('[data-sector-detail-copy]');
+  var index = document.querySelector('[data-sector-detail-index]');
+  if (!cards.length || !detail || !title || !copy || !index) return;
+
+  function activate(card){
+    cards.forEach(function(item){
+      var active = item === card;
+      item.classList.toggle('is-active', active);
+      item.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    var heading = card.querySelector('h3');
+    var description = card.querySelector('p');
+    title.textContent = heading ? heading.textContent : '';
+    copy.textContent = description ? description.textContent : '';
+    index.textContent = (card.getAttribute('data-sector-index') || '01') + ' / ' + String(cards.length).padStart(2, '0');
+    detail.classList.remove('is-updating');
+    window.requestAnimationFrame(function(){ detail.classList.add('is-updating'); });
+  }
+
+  cards.forEach(function(card){
+    card.addEventListener('click', function(){ activate(card); });
+    card.addEventListener('keydown', function(event){
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        activate(card);
+      }
+    });
+  });
+  activate(cards[0]);
+})();
+</script>
+
 </body>
 </html>
 
