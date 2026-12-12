@@ -523,7 +523,22 @@ body{overflow-anchor:none}
 .tile h3{font-size:14px;text-transform:uppercase;margin-bottom:8px;letter-spacing:.04em}
 .tile p{font-size:13.5px}
 
-.chip-grid{display:flex;flex-wrap:wrap;gap:9px}
+/* The qualifications read as a grid of coloured marks rather than a row of
+   plain pills — the icon carries the meaning, the code anchors it. */
+.chip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.q-card{display:flex;flex-direction:column;align-items:center;text-align:center;
+  gap:7px;padding:18px 12px 16px;background:#fff;border:1px solid var(--gray-line);
+  border-radius:12px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.q-card:hover{border-color:var(--orange);box-shadow:0 8px 20px rgba(0,0,0,.07);
+  transform:translateY(-2px)}
+.q-ico{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;
+  background:#f4f8f6}
+.q-ico svg{width:30px;height:30px}
+.q-code{font-family:var(--font-head);font-size:13px;font-weight:700;
+  letter-spacing:.06em;color:var(--green)}
+.q-label{font-size:12.5px;line-height:1.4;color:#4d4d4d}
+@media (max-width:860px){.chip-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.chip-grid{grid-template-columns:repeat(2,1fr)}}
 .chip{background:var(--gray-bg);border-left:3px solid var(--green);padding:8px 14px;
   font-size:13px;font-family:var(--font-head);font-weight:500;color:#414141}
 

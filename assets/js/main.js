@@ -389,8 +389,35 @@
   function renderDesignations() {
     var box = $('#designations');
     if (!box) return;
+    /* One coloured mark per qualification. Keyed off the code in brackets,
+       falling back to the label itself for the two that carry no code. */
+    var G = '#19653e', A = '#f6a12a';
+    var ICON = {
+      CA:   '<rect x="5" y="3" width="14" height="18" rx="2" fill="#fff" stroke="' + G + '"/><path d="M9 8h6M9 12h6M9 16h3" stroke="' + G + '"/><circle cx="17.5" cy="17.5" r="4" fill="' + A + '"/><path d="M15.8 17.4l1.3 1.3 2.3-2.5" stroke="#fff" stroke-width="1.6"/>',
+      CMA:  '<rect x="5" y="3" width="14" height="18" rx="2" fill="#fff" stroke="' + G + '"/><rect x="7.5" y="5.5" width="9" height="3.5" fill="' + A + '"/><circle cx="9" cy="13" r="1.1" fill="' + G + '"/><circle cx="12" cy="13" r="1.1" fill="' + G + '"/><circle cx="15" cy="13" r="1.1" fill="' + G + '"/><circle cx="9" cy="17" r="1.1" fill="' + G + '"/><circle cx="12" cy="17" r="1.1" fill="' + G + '"/><rect x="13.9" y="15.9" width="2.2" height="4.2" rx="1.1" fill="' + A + '"/>',
+      CS:   '<rect x="3" y="7" width="18" height="12" rx="2" fill="#fff" stroke="' + G + '"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7" stroke="' + G + '"/><rect x="3.6" y="11" width="16.8" height="2.6" fill="' + A + '"/>',
+      CFA:  '<path d="M4 4v16h16" stroke="' + G + '" stroke-width="2"/><path d="M7 16l3.5-4.2 3 2.6L18.5 8" stroke="' + A + '" stroke-width="2.4"/><circle cx="18.5" cy="8" r="2" fill="' + G + '"/>',
+      CISA: '<path d="M12 3l7 3v5.2c0 4.4-3 7.9-7 9.8-4-1.9-7-5.4-7-9.8V6z" fill="#fff" stroke="' + G + '"/><path d="M8.6 12.2l2.5 2.4 4.4-4.6" stroke="' + A + '" stroke-width="2.4"/>',
+      CIA:  '<rect x="4" y="4" width="12" height="16" rx="2" fill="#fff" stroke="' + G + '"/><rect x="7.5" y="2.4" width="5" height="3.2" rx="1" fill="' + A + '"/><circle cx="16.2" cy="15.2" r="3.8" fill="#fff" stroke="' + G + '"/><path d="M18.9 17.9L21.6 20.6" stroke="' + A + '" stroke-width="2.4"/>',
+      CFE:  '<circle cx="10.6" cy="10.6" r="6.3" fill="#fff" stroke="' + G + '"/><path d="M15.2 15.2L21 21" stroke="' + G + '" stroke-width="2.2"/><path d="M10.6 7.6v4" stroke="' + A + '" stroke-width="2.4"/><circle cx="10.6" cy="13.8" r="1.2" fill="' + A + '"/>',
+      LLB:  '<path d="M12 5.5v15M8 20.5h8" stroke="' + G + '" stroke-width="2"/><path d="M4.5 8.5h15" stroke="' + G + '"/><path d="M4.5 8.5L2 14h5zM19.5 8.5L17 14h5z" fill="' + A + '" stroke="' + G + '"/><circle cx="12" cy="4.4" r="1.6" fill="' + G + '"/>',
+      MBA:  '<path d="M2.5 9.2L12 5l9.5 4.2L12 13.4z" fill="' + G + '"/><path d="M6.6 11.4v4.3c0 1.4 2.4 2.5 5.4 2.5s5.4-1.1 5.4-2.5v-4.3" stroke="' + G + '"/><path d="M21.5 9.2v5.4" stroke="' + A + '" stroke-width="2.2"/>',
+      Engineers: '<circle cx="12" cy="12" r="7.3" fill="#fff" stroke="' + G + '"/><path d="M12 2.4v3.2M12 18.4v3.2M21.6 12h-3.2M5.6 12H2.4M18.8 5.2l-2.3 2.3M7.5 16.5l-2.3 2.3M18.8 18.8l-2.3-2.3M7.5 7.5L5.2 5.2" stroke="' + G + '" stroke-width="2"/><circle cx="12" cy="12" r="3.3" fill="' + A + '"/>',
+      Social: '<circle cx="9" cy="8.4" r="3.1" fill="#fff" stroke="' + G + '"/><path d="M3.4 19.4c0-3.1 2.5-5.2 5.6-5.2s5.6 2.1 5.6 5.2" stroke="' + G + '"/><circle cx="17.2" cy="9.6" r="2.5" fill="' + A + '"/><path d="M13.9 19.4c0-2.5 1.5-4.2 3.3-4.2s3.3 1.7 3.3 4.2" stroke="' + A + '" stroke-width="2.2"/>'
+    };
+
     box.innerHTML = D.team.designations.map(function (d) {
-      return '<span class="chip">' + d + '</span>';
+      var code = (d.match(/\(([A-Z]+)\)/) || [])[1];
+      if (!code) code = /social/i.test(d) ? 'Social' : 'Engineers';
+      var art = ICON[code] || ICON.CA;
+      var label = d.replace(/\s*\([A-Z]+\)\s*$/, '');
+      var abbr = code === 'Social' || code === 'Engineers' ? '' :
+                 '<b class="q-code">' + code + '</b>';
+      return '<div class="q-card"><span class="q-ico">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" ' +
+        'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' +
+        art + '</svg></span>' + abbr +
+        '<span class="q-label">' + label + '</span></div>';
     }).join('');
   }
 
