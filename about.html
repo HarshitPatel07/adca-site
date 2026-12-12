@@ -205,16 +205,21 @@
     </div>
   </section>
 
-  <section class="about-team about-team--sectors">
+  <section class="about-team about-team--sectors" data-sector-section>
     <div class="about-shell">
       <div class="about-team__head">
         <div>
           <p class="about-eyebrow">Where we work</p>
-          <h2>Sectors named by ADCA.</h2>
+          <h2>Coverage across the economy.</h2>
         </div>
-        <p>The official ADCA profile describes work for diverse organisations in both the private and public sectors, with reach across diversified sectors of the economy.</p>
+        <p>ADCA’s official profile describes work for diverse organisations across the private and public sectors, with reach across diversified sectors of the economy.</p>
       </div>
-      <div class="industry-grid industry-grid--sectors" data-sector-grid aria-label="Sectors named on the official ADCA website">
+      <div class="sector-board">
+        <div class="sector-board__top">
+          <span>Sector coverage</span>
+          <strong>03 official categories</strong>
+        </div>
+        <div class="industry-grid industry-grid--sectors" data-sector-grid aria-label="Sectors named on the official ADCA website">
         <article class="industry-card" data-sector-card data-sector-index="01" role="button" tabindex="0" aria-pressed="false">
           <span class="industry-card__icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 38V12h32v26M14 18h5m10 0h5M14 24h5m10 0h5M14 30h5m10 0h5M5 38h38"/><path d="M18 12V7h12v5"/></svg></span>
           <div><h3>Private sector</h3><p>ADCA’s official profile names private organisations among the organisations it serves.</p></div>
@@ -227,6 +232,7 @@
           <span class="industry-card__icon" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c5 5 8 11 8 17s-3 12-8 17c-5-5-8-11-8-17s3-12 8-17zM12 13c7 4 17 4 24 0M12 35c7-4 17-4 24 0"/></svg></span>
           <div><h3>Diversified sectors of the economy</h3><p>The official site describes ADCA’s reach across diversified sectors without publishing a fixed industry list.</p></div>
         </article>
+        </div>
       </div>
       <div class="sector-detail" data-sector-detail aria-live="polite">
         <span class="sector-detail__index" data-sector-detail-index>01 / 03</span>
@@ -434,6 +440,20 @@
     });
   });
   activate(cards[0]);
+
+  var pointerInside = false;
+  grid.addEventListener('pointerenter', function(){ pointerInside = true; });
+  grid.addEventListener('pointerleave', function(){ pointerInside = false; });
+  grid.addEventListener('focusin', function(){ pointerInside = true; });
+  grid.addEventListener('focusout', function(){ pointerInside = false; });
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var next = 0;
+    window.setInterval(function(){
+      if (pointerInside) return;
+      next = (next + 1) % cards.length;
+      activate(cards[next]);
+    }, 4200);
+  }
 })();
 </script>
 
