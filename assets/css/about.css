@@ -471,6 +471,102 @@
   .sector-board__top{align-items:flex-start;flex-direction:column;gap:5px;margin-bottom:14px}
 }
 
+/* Official industry coverage grid — crisp SVG tiles based on ADCA publication material. */
+.about-team--industries{
+  padding-top:78px;
+  padding-bottom:88px;
+  background:linear-gradient(135deg,#f4f7f3 0%,#fffdf8 100%);
+}
+.industry-board{
+  position:relative;
+  padding:22px;
+  border-radius:24px;
+  background:#064c2c;
+  box-shadow:0 22px 48px rgba(20,52,31,.14);
+  overflow:hidden;
+}
+.industry-board::before,.industry-board::after{
+  content:"";
+  position:absolute;
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:50%;
+  pointer-events:none;
+}
+.industry-board::before{width:540px;height:540px;right:-280px;top:-410px;box-shadow:0 0 0 24px rgba(255,255,255,.035),0 0 0 54px rgba(255,255,255,.02)}
+.industry-board::after{width:270px;height:270px;left:-190px;bottom:-230px}
+.industry-board__top{
+  position:relative;z-index:1;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  margin:0 2px 18px;padding-bottom:15px;
+  border-bottom:1px solid rgba(255,255,255,.18);
+  color:#dce9df;font:600 11px 'Saira',sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;
+}
+.industry-board__top strong{color:#ffbd55;font-weight:600}
+.industry-grid--industries{
+  position:relative;z-index:1;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:10px;
+}
+.industry-grid--industries .industry-card--tile{
+  display:flex;
+  min-height:148px;
+  padding:15px 12px 13px;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  border:1px solid #d9e7dc;
+  border-radius:14px;
+  background:linear-gradient(145deg,#ffffff 0%,#f2f8f3 100%);
+  text-align:center;
+  box-shadow:0 8px 18px rgba(0,0,0,.07);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.industry-grid--industries .industry-card--tile:hover,
+.industry-grid--industries .industry-card--tile:focus-within{
+  transform:translateY(-4px);
+  border-color:#ffbd55;
+  box-shadow:0 14px 26px rgba(0,0,0,.15);
+}
+.industry-grid--industries .industry-card__icon{
+  width:54px;height:54px;
+  border-radius:16px;
+  border-color:#f5c777;
+  background:#fff8eb;
+}
+.industry-grid--industries .industry-card__icon svg{width:31px;height:31px}
+.industry-grid--industries .industry-card h3{
+  max-width:15ch;
+  margin:0;
+  padding:0;
+  color:var(--about-ink);
+  font:600 13px/1.2 'Saira',sans-serif;
+}
+.industry-board__note{
+  position:relative;z-index:1;
+  margin:18px 2px 0;
+  color:#cfe2d4;
+  font-size:12px;
+  line-height:1.5;
+}
+@media(max-width:1150px){
+  .industry-grid--industries{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .industry-grid--industries{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .industry-grid--industries .industry-card--tile{min-height:132px;padding:12px 8px}
+  .industry-grid--industries .industry-card__icon{width:46px;height:46px;border-radius:13px}
+  .industry-grid--industries .industry-card__icon svg{width:27px;height:27px}
+  .industry-grid--industries .industry-card h3{font-size:12px}
+}
+@media(max-width:480px){
+  .about-team--industries{padding-top:56px;padding-bottom:62px}
+  .industry-board{padding:15px;border-radius:18px}
+  .industry-board__top{align-items:flex-start;flex-direction:column;gap:5px;margin-bottom:14px}
+  .industry-grid--industries{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+}
+
 
 /* Interactive sectors — selected card drives a factual detail panel. */
 .industry-grid--sectors .industry-card[data-sector-card]{
